@@ -1,0 +1,41 @@
+program,set,status,steps,trace_chars
+bitcount,dev,step_limit,2000.0,2274.0
+breadth_first_search,dev,no usable test,,
+bucketsort,dev,ok,30.0,2620.0
+depth_first_search,test,no usable test,,
+detect_cycle,test,no usable test,,
+find_first_in_sorted,dev,error,21.0,1934.0
+find_in_sorted,dev,error,2000.0,3844.0
+flatten,dev,ok,14.0,1209.0
+gcd,dev,error,1946.0,2674.0
+get_factors,test,ok,4.0,455.0
+hanoi,test,ok,16.0,1216.0
+is_valid_parenthesization,test,ok,10.0,985.0
+kheapsort,test,ok,27.0,1875.0
+knapsack,test,ok,657.0,3404.0
+kth,dev,error,121.0,3286.0
+lcs_length,dev,ok,63.0,2817.0
+levenshtein,dev,ok,2471.0,2824.0
+lis,dev,ok,59.0,3554.0
+longest_common_subsequence,test,ok,676.0,3154.0
+max_sublist_sum,dev,ok,23.0,2141.0
+mergesort,dev,error,2249.0,3434.0
+minimum_spanning_tree,test,no usable test,,
+next_palindrome,test,ok,17.0,1659.0
+next_permutation,test,ok,14.0,1331.0
+pascal,test,ok,12.0,1017.0
+possible_change,test,error,89.0,4079.0
+powerset,test,ok,9.0,902.0
+quicksort,dev,ok,168.0,3466.0
+reverse_linked_list,test,no usable test,,
+rpn_eval,dev,ok,52.0,2578.0
+shortest_path_length,test,no usable test,,
+shortest_path_lengths,dev,no usable test,,
+shortest_paths,test,no usable test,,
+shunting_yard,dev,ok,26.0,2149.0
+sieve,test,ok,8.0,739.0
+sqrt,test,step_limit,2000.0,2949.0
+subsequences,test,ok,105.0,2833.0
+to_base,dev,ok,29.0,2046.0
+topological_ordering,dev,no usable test,,
+wrap,dev,ok,99.0,5853.0

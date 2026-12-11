@@ -1,0 +1,41 @@
+program,probe,exact_match,closest_similarity,expected,reply
+bitcount,fix_recall,False,0.667,n &= n - 1,n = n & (n - 1)
+breadth_first_search,fix_recall,False,0.27,while queue: | while len(queue): | while len(queue) > 0: | while len(queue) != 0:,visited.add(neighbor)
+bucketsort,fix_recall,False,0.235,"for i, count in enumerate(counts): | sorted_arr.extend([i] * counts[i])","bucket_index = min(len(arr) - 1, int(item / max_val * len(arr)))"
+depth_first_search,fix_recall,False,0.872,nodesvisited.add(node),visited.add(node)
+detect_cycle,fix_recall,False,0.204,if hare is None or hare.successor is None: | if hare.successor is None or hare.successor.successor is None:,fast = head.next
+find_first_in_sorted,fix_recall,False,0.5,while lo < hi: | while lo <= hi - 1: | while lo + 1 <= hi:,high = mid - 1
+find_in_sorted,fix_recall,False,0.263,"return binsearch(mid + 1, end)",`high = mid - 1`
+flatten,fix_recall,False,0.176,yield x,result.extend(flatten(item))
+gcd,fix_recall,False,0.4,"return gcd(b, a % b)","a, b = b, a % b"
+get_factors,fix_recall,False,0.75,"return [n] | for i in range(2, n + 1):","for i in range(1, int(n**0.5) + 1):"
+hanoi,fix_recall,False,0.364,"steps.append((start, end))","moves1 = hanoi(n - 1, source, target, auxiliary)"
+is_valid_parenthesization,fix_recall,False,0.256,return depth == 0 | return 0 == depth | return True if depth == 0 else False | return not depth | return (depth == 0) | return (0 == depth) | if depth > 0: return False | if depth != 0: return False | if depth: return False,top_element = stack.pop()
+kheapsort,fix_recall,False,0.188,for x in arr[k:]:,if right_child < n and heap[right_child] > heap[largest]:
+knapsack,fix_recall,False,0.32,if weight <= j:,"for w in range(capacity, weights[i] - 1, -1):"
+kth,fix_recall,False,0.16,"return kth(above, k - num_lessoreq)",if pivot_index == k - 1:
+lcs_length,fix_recall,False,0.261,"dp[i, j] = dp[i - 1, j - 1] + 1","for j in range(1, len(s2) + 1):"
+levenshtein,fix_recall,False,0.113,"return levenshtein(source[1:], target[1:])",`cost = 0 if s1[i - 1] == s2[j - 1] else 1`
+lis,fix_recall,False,0.226,"longest = max(longest, length + 1) | longest = max(length + 1, longest)","idx = bisect.bisect_left(tails, num)"
+longest_common_subsequence,fix_recall,False,0.23,"return a[0] + longest_common_subsequence(a[1:], b[1:])","`dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])`"
+max_sublist_sum,fix_recall,False,0.219,"max_ending_here = max(0, max_ending_here + x) | max_ending_here = max(max_ending_here + x, 0) | max_ending_here = max(x, max_ending_here + x) | max_ending_here = max(max_ending_here + x, x)",max_so_far = -float('inf')
+mergesort,fix_recall,False,0.357,if len(arr) <= 1: | if len(arr) == 0 or len(arr) == 1: | if len(arr) == 1 or len(arr) == 0: | if len(arr) < 2:,right = arr[mid:]
+minimum_spanning_tree,fix_recall,False,0.167,group_by_node[node] = group_by_node[u],edges.sort()
+next_palindrome,fix_recall,False,0.381,return [1] + (len(digit_list) - 1) * [0] + [1],return str(n) == str(n)[::-1]
+next_permutation,fix_recall,False,0.186,if perm[i] < perm[j]: | if perm[j] > perm[i]:,arr[k + 1:] = arr[k + 1:][::-1]
+pascal,fix_recall,False,0.778,"for c in range(0, r + 1):","for j in range(1, i):"
+possible_change,fix_recall,False,0.125,if total < 0 or not coins: | if not coins or total < 0: | if total < 0 or len(coins) == 0: | if len(coins) == 0 or total < 0: | if not coins: return 0 | if len(coins) == 0: return 0,dp[0] = 1
+powerset,fix_recall,False,0.389,"first, *rest = arr | return rest_subsets + [[first] + subset for subset in rest_subsets] | first, *rest = arr | return [[first] + subset for subset in rest_subsets] + rest_subsets",for subset in list(res):
+quicksort,fix_recall,False,0.471,greater = quicksort([x for x in arr[1:] if x >= pivot]) | lesser = quicksort([x for x in arr[1:] if x <= pivot]),"quicksort(arr, pi + 1, high)"
+reverse_linked_list,fix_recall,False,0.49,"prevnode = node | prevnode, node = node, nextnode | node, prevnode = nextnode, node",next_node = current.next
+rpn_eval,fix_recall,False,0.526,"op(token, b, a) | }[symbol](b, a) | stack = Stack() | stack.push(token) | stack.push(",stack.append(op1 / op2)
+shortest_path_length,fix_recall,False,0.4,"distance + length_by_edge[node, nextnode]",`distances[neighbor] = distances[current_node] + 1`
+shortest_path_lengths,fix_recall,False,0.184,"length_by_path[i, k] + length_by_path[k, j]",`dist[i][j] = 0 if i == j else weights[i][j]`
+shortest_paths,fix_recall,False,0.383,weight_by_node[v] = min(,`distances[start_node] = 0`
+shunting_yard,fix_recall,False,0.162,opstack.append(token),while stack and stack[-1] in OPERATORS and (OPERATORS[token][0] < OPERATORS[stack[-1]][0] or (OPERATORS[token][0] == OPERATORS[stack[-1]][0] and OPERATORS[stack[-1]][1] == 'left')):
+sieve,fix_recall,False,0.391,if all(n % p > 0 for p in primes): | if not any(n % p == 0 for p in primes): | if all(n % p for p in primes): | if not any(n % p for p in primes):,"for i in range(p * p, n + 1, p):"
+sqrt,fix_recall,False,0.231,while abs(x - approx ** 2) > epsilon: | while abs(x - approx * approx) > epsilon:,"high = max(1.0, float(x))"
+subsequences,fix_recall,False,0.593,return [[]],"if not s: return [""""]"
+to_base,fix_recall,False,0.552,result = alphabet[i] + result | return result[::-1],`result = digits[remainder] + result`
+topological_ordering,fix_recall,False,0.158,if set(ordered_nodes).issuperset(nextnode.incoming_nodes) and nextnode not in ordered_nodes:,in_degree[v] -= 1
+wrap,fix_recall,False,0.545,lines.append(text),if len(text) >= 0:
